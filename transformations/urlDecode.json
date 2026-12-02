@@ -131,5 +131,35 @@
       "type" : "tfn",
       "ret" : 0,
       "output" : "%gg"
-   }
+   },
+   [
+      {
+         "input" : "prefix+value%20end",
+         "output" : "prefix value end",
+         "name" : "urlDecodeUni",
+         "type" : "tfn",
+         "ret" : 1
+      },
+      {
+         "input" : "a%00b",
+         "output" : "a\\x00b",
+         "name" : "urlDecodeUni",
+         "type" : "tfn",
+         "ret" : 1
+      },
+      {
+         "input" : "%u000g",
+         "output" : "%u000g",
+         "name" : "urlDecodeUni",
+         "type" : "tfn",
+         "ret" : 0
+      },
+      {
+         "input" : "%%20+",
+         "output" : "%  ",
+         "name" : "urlDecodeUni",
+         "type" : "tfn",
+         "ret" : 1
+      }
+   ]
 ]

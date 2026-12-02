@@ -103,5 +103,33 @@
       "input" : "\\\\0",
       "type" : "tfn",
       "name" : "jsDecode"
+   },
+   {
+      "input" : "prefix\\x41end",
+      "output" : "prefixAend",
+      "name" : "jsDecode",
+      "type" : "tfn",
+      "ret" : 1
+   },
+   {
+      "input" : "\\u003cscript\\u003e",
+      "output" : "<script>",
+      "name" : "jsDecode",
+      "type" : "tfn",
+      "ret" : 1
+   },
+   {
+      "input" : "a\\x00b",
+      "output" : "a\\x00b",
+      "name" : "jsDecode",
+      "type" : "tfn",
+      "ret" : 1
+   },
+   {
+      "input" : "\\x0g",
+      "output" : "\\x0g",
+      "name" : "jsDecode",
+      "type" : "tfn",
+      "ret" : 0
    }
 ]
