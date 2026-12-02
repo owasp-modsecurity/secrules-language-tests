@@ -96,5 +96,40 @@
       "name" : "escapeSeqDecode",
       "ret" : 1,
       "output" : "\\u0000"
+   },
+   {
+      "input" : "abcd\\ne",
+      "type" : "tfn",
+      "name" : "escapeSeqDecode",
+      "ret" : 1,
+      "output" : "abcd\ne"
+   },
+   {
+      "input" : "\\x41\\x2f\\x3C",
+      "output" : "A/<",
+      "name" : "escapeSeqDecode",
+      "type" : "tfn",
+      "ret" : 1
+   },
+   {
+      "input" : "\\u0041",
+      "output" : "\\u0041",
+      "name" : "escapeSeqDecode",
+      "type" : "tfn",
+      "ret" : 0
+   },
+   {
+      "input" : "\\\\",
+      "output" : "\\",
+      "name" : "escapeSeqDecode",
+      "type" : "tfn",
+      "ret" : 1
+   },
+   {
+      "input" : "pre\\x00post",
+      "output" : "pre\\u0000post",
+      "name" : "escapeSeqDecode",
+      "type" : "tfn",
+      "ret" : 1
    }
 ]
